@@ -1,6 +1,6 @@
 
 
-public class challenge_47 {
+public class challenges_47 {
     public static void main(String[] args) {
 //        skip("","bdaabudbap");
 //        System.out.println(skip("bsdaaak"));
